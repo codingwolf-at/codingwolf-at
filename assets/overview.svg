@@ -14,17 +14,17 @@
   <rect x="0.5" y="0.5" rx="8" width="491" height="269" fill="#ffffff" stroke="#e9e9e7"/>
   <text x="28" y="38" class="label">GitHub stats</text>
   <g transform="translate(28, 94)"><g class="rise" style="animation-delay:100ms">
-    <text x="0" y="0" class="num">1,324</text>
+    <text x="0" y="0" class="num">1,395</text>
     <text x="0" y="22" class="text">Commits</text>
     <text x="0" y="38" class="meta">past year</text>
   </g></g>
   <g transform="translate(178, 94)"><g class="rise" style="animation-delay:180ms">
-    <text x="0" y="0" class="num">83</text>
+    <text x="0" y="0" class="num">84</text>
     <text x="0" y="22" class="text">Pull requests</text>
     <text x="0" y="38" class="meta">all time</text>
   </g></g>
   <g transform="translate(328, 94)"><g class="rise" style="animation-delay:260ms">
-    <text x="0" y="0" class="num">7</text>
+    <text x="0" y="0" class="num">8</text>
     <text x="0" y="22" class="text">Contributed to</text>
     <text x="0" y="38" class="meta">repositories</text>
   </g></g>
@@ -58,16 +58,16 @@
   </defs>
   <rect x="0.5" y="0.5" rx="8" width="491" height="269" fill="#ffffff" stroke="#e9e9e7"/>
   <text x="28" y="38" class="label">Top languages</text>
-  <g transform="translate(28, 72)"><rect x="0.00" y="0" width="191.22" height="10" rx="2" fill="#191919"/><rect x="194.22" y="0" width="86.31" height="10" rx="2" fill="#4a4947"/><rect x="283.52" y="0" width="58.23" height="10" rx="2" fill="#787774"/><rect x="344.75" y="0" width="41.09" height="10" rx="2" fill="#a5a4a1"/><rect x="388.84" y="0" width="29.65" height="10" rx="2" fill="#c9c8c5"/><rect x="421.48" y="0" width="11.52" height="10" rx="2" fill="#e3e2df"/></g>
+  <g transform="translate(28, 72)"><rect x="0.00" y="0" width="189.95" height="10" rx="2" fill="#191919"/><rect x="192.95" y="0" width="85.73" height="10" rx="2" fill="#4a4947"/><rect x="281.68" y="0" width="57.83" height="10" rx="2" fill="#787774"/><rect x="342.51" y="0" width="40.80" height="10" rx="2" fill="#a5a4a1"/><rect x="386.31" y="0" width="32.27" height="10" rx="2" fill="#c9c8c5"/><rect x="421.58" y="0" width="11.42" height="10" rx="2" fill="#e3e2df"/></g>
   <g transform="translate(28, 128)"><g class="rise" style="animation-delay:100ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#191919"/>
     <text x="20" y="0" class="text" style="fill:#191919">Swift</text>
-    <text x="200" y="0" class="meta" text-anchor="end">44.5%</text>
+    <text x="200" y="0" class="meta" text-anchor="end">44.3%</text>
   </g></g>
   <g transform="translate(254, 128)"><g class="rise" style="animation-delay:170ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#4a4947"/>
     <text x="20" y="0" class="text" style="fill:#191919">JavaScript</text>
-    <text x="200" y="0" class="meta" text-anchor="end">20.5%</text>
+    <text x="200" y="0" class="meta" text-anchor="end">20.3%</text>
   </g></g>
   <g transform="translate(28, 168)"><g class="rise" style="animation-delay:240ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#787774"/>
@@ -77,12 +77,12 @@
   <g transform="translate(254, 168)"><g class="rise" style="animation-delay:310ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#a5a4a1"/>
     <text x="20" y="0" class="text" style="fill:#191919">HTML</text>
-    <text x="200" y="0" class="meta" text-anchor="end">10.1%</text>
+    <text x="200" y="0" class="meta" text-anchor="end">10.0%</text>
   </g></g>
   <g transform="translate(28, 208)"><g class="rise" style="animation-delay:380ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#c9c8c5"/>
     <text x="20" y="0" class="text" style="fill:#191919">Python</text>
-    <text x="200" y="0" class="meta" text-anchor="end">7.5%</text>
+    <text x="200" y="0" class="meta" text-anchor="end">8.1%</text>
   </g></g>
   <g transform="translate(254, 208)"><g class="rise" style="animation-delay:450ms">
     <rect x="0" y="-9" width="10" height="10" rx="2" fill="#e3e2df"/>
