@@ -41,6 +41,15 @@ const atul = {
 - Shipped AI-driven features for an enterprise HR SaaS used by hundreds of CHROs, with insights from tens of millions of responses
 - Led dashboard architecture improvements and owned production issues end to end
 
+## Open source
+
+Some of my merged pull requests:
+
+- **React Aria** · [adobe/react-spectrum#11053](https://github.com/adobe/react-spectrum/pull/11053): Escape now closes a dialog when a table, grid list or tree inside it can't clear its selection
+- **Base UI** · [mui/base-ui#6326](https://github.com/mui/base-ui/pull/6326): the docs show the right search shortcut for your platform on first paint, with no flicker on hydration
+- **Plane** · [makeplane/plane#10400](https://github.com/makeplane/plane/pull/10400): a CI check, built on the TypeScript compiler API, that fails pull requests adding hardcoded UI strings
+- **Happier** · [happier-dev/happier#1018](https://github.com/happier-dev/happier/pull/1018): messages starting with a number, like `1.1.5`, now send in terminal Claude sessions
+
 ## Featured projects
 
 | Project | What it is | Built with |
