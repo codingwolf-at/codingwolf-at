@@ -55,9 +55,9 @@ Some of my merged pull requests:
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**Tern**](https://github.com/codingwolf-at/tern) · [site](https://tern-site.vercel.app) | Native macOS menu bar app that tells you when it's your turn across GitHub, Plane, AI agents and Calendar | Swift, SwiftUI |
-| [**HireTrack**](https://github.com/codingwolf-at/hiretrack) · [live](https://hiretrack-ruddy.vercel.app) | Job application tracking dashboard with auth, live metrics and pipeline stages | Next.js, TypeScript, Supabase |
+| [**Cliprig**](https://github.com/codingwolf-at/cliprig) | Claude Code plugin that turns podcasts, streams and long videos into captioned vertical clips, with your approval before every post | Python, FFmpeg |
+| [**dont-fry-my-pc**](https://github.com/codingwolf-at/dont-fry-my-pc) | Claude Code plugin that keeps heavy commands from overloading a weak or hot machine | Shell |
 | [**ReviewUI**](https://github.com/codingwolf-at/ai-ui-reviewer) · [live](https://ai-ui-reviewer.vercel.app) | Reviews UI code and screenshots with AI and returns UX, accessibility and code-quality feedback | Next.js, OpenRouter AI |
-| [**Crescent UI**](https://github.com/codingwolf-at/crescent-ui) · [live](https://crescent-ui.netlify.app) | Lightweight CSS component library served from a CDN, with no framework lock-in | HTML, CSS |
 
 ## Tech stack
 
